@@ -7,7 +7,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
-import de.soderer.swing.modern.Button;
 import javax.swing.JPopupMenu;
 
 import de.soderer.applicationbase.ApplicationConfigurationProperties;
@@ -17,6 +16,7 @@ import de.soderer.languagepropertiesmanager.model.LanguagePropertiesModel;
 import de.soderer.languagepropertiesmanager.storage.LanguageProperty;
 import de.soderer.languagepropertiesmanager.worker.DeepLHelper;
 import de.soderer.languagepropertiesmanager.worker.TranslateLanguagePropertiesWorker;
+import de.soderer.swing.modern.Button;
 import de.soderer.swing.modern.ComboSelectionDialog;
 import de.soderer.swing.modern.ProgressDialog;
 import de.soderer.swing.modern.SimpleInputDialog;

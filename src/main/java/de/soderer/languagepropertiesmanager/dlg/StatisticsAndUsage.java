@@ -11,6 +11,9 @@ import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import de.soderer.csv.CsvFormat;
+import de.soderer.csv.CsvReader;
+import de.soderer.csv.CsvWriter;
 import de.soderer.languagepropertiesmanager.LanguagePropertiesManager;
 import de.soderer.languagepropertiesmanager.model.LanguagePropertiesModel;
 import de.soderer.languagepropertiesmanager.storage.LanguagePropertiesFileSetReader;
@@ -23,9 +26,6 @@ import de.soderer.utilities.FileUtilities;
 import de.soderer.utilities.LangResources;
 import de.soderer.utilities.StringUtilities;
 import de.soderer.utilities.collection.UniqueFifoQueuedList;
-import de.soderer.utilities.csv.CsvFormat;
-import de.soderer.utilities.csv.CsvReader;
-import de.soderer.utilities.csv.CsvWriter;
 
 /**
  * Statistics of the loaded properties and the check of their usage in source

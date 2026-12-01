@@ -6,7 +6,6 @@ import java.util.Set;
 import java.util.concurrent.ExecutionException;
 import java.util.function.Consumer;
 
-import de.soderer.swing.modern.Button;
 import javax.swing.JPopupMenu;
 
 import de.soderer.languagepropertiesmanager.LanguagePropertiesException;
@@ -16,6 +15,7 @@ import de.soderer.languagepropertiesmanager.worker.ImportFromCsvWorker;
 import de.soderer.languagepropertiesmanager.worker.ImportFromExcelWorker;
 import de.soderer.languagepropertiesmanager.worker.LoadLanguagePropertiesWorker;
 import de.soderer.swing.SwingDialogUtilities;
+import de.soderer.swing.modern.Button;
 import de.soderer.swing.modern.ComboSelectionDialog;
 import de.soderer.swing.modern.ProgressDialog;
 import de.soderer.utilities.ConfigurationProperties;
