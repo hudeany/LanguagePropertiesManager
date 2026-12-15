@@ -26,9 +26,9 @@
 	<property name="proxyautoconfig.version" value="26.1.7" />
 	<property name="network.version" value="26.0.45" />
 	<property name="soderer-console.version" value="26.0.19" />
-	<property name="soderer-swing.version" value="26.0.59" />
+	<property name="soderer-swing.version" value="26.0.60" />
 	<property name="soderer-utilities.version" value="26.3.11" />
-	<property name="soderer-applicationbase.version" value="26.0.72" />
+	<property name="soderer-applicationbase.version" value="26.0.73" />
 
 	<patternset id="application.resources">
 		<include name="**/LanguageProperties*.properties" />
